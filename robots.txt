@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Allow crawling of CSS and JavaScript
+Allow: /*.css$
+Allow: /*.js$
+
+# Specify the sitemap
+Sitemap: https://kaycrown.com/sitemap.xml
+
+# Crawl delay (in seconds)
+Crawl-delay: 1
